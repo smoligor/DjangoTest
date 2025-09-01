@@ -1,0 +1,11 @@
+Django==4.2.14
+djangorestframework==3.15.2
+msal==1.31.0
+requests==2.32.3
+bleach==6.1.0
+cryptography==43.0.1
+django-environ==0.11.2
+celery==5.3.6
+redis==5.0.7
+psycopg2==2.9.9
+gunicorn==21.2.0
