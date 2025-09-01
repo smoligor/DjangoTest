@@ -3,8 +3,7 @@
 Outlook (Microsoft Graph) email ingestion with OAuth and a small HTTP API.
 
 Quick start
-- Copy `.env.example` to `.env` and set:
-  - `MS_CLIENT_ID`, `MS_CLIENT_SECRET` (Azure App Registration)
+  - set: `MS_CLIENT_ID`, `MS_CLIENT_SECRET` (Azure App Registration)
   - `FERNET_KEY` (generate with `from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())`)
   - Ensure `MS_SCOPES=openid,profile,offline_access,User.Read,Mail.Read`
 - Azure portal: App Registration → Platform `Web` → Redirect URI `http://localhost:8000/api/oauth/callback` → Accounts: Personal (or switch `MS_TENANT`).
